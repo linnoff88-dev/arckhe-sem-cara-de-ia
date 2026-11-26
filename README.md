@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![sem-cara-de-ia](guia/assets/banner.jpg)](https://inematds.github.io/sem-cara-de-ia/guia/)
+[![sem-cara-de-ia](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 Seu site feito com IA tem cara de IA, e o cliente percebe. O **teste da cara de IA** mostra o quêÂª e como corrigir.
 
@@ -20,7 +20,7 @@ O teste mede sinais de site genêÂ©rico; nêÂ£o descobre quem fez o site
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/sem-cara-de-ia/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=lQ953BUQMjU êÂ· Short: https://youtube.com/shorts/Nwhl8Xt11us
 
@@ -29,7 +29,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/sem-cara-d
 Com Git e Node.js instalados, rode:
 
 ```sh
-git clone https://github.com/inematds/sem-cara-de-ia
+git clone https://github.com/linnoff88-dev/sem-cara-de-ia
 cd sem-cara-de-ia
 node checar.js exemplos/com-cara-de-ia --sem-cor
 ```
@@ -205,7 +205,7 @@ A skill leva o checador junto e orienta o Claude Code a medir, escolher uma dire
 
 ```sh
 mkdir -p ~/.claude/skills/
-git clone https://github.com/inematds/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
+git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
 ```
 
 Se jêÂ¡ clonou e estêÂ¡ na raiz do kit, basta copiar:
@@ -253,14 +253,14 @@ A suêÂ­te verifica os sinais, os exemplos, o cêÂ¡lculo de contraste e 
 
 ## Kits irmêÂ£os
 
-- [site-inspirado](https://inematds.github.io/site-inspirado/guia/) ê¢â¬â cria o site com estilo a partir de referêÂªncias.
-- [site-que-vende](https://inematds.github.io/site-que-vende/guia/) ê¢â¬â audita se o site traz cliente.
+- [site-inspirado](https://linnoff88-dev.github.io/arckhe-/guia/) ê¢â¬â cria o site com estilo a partir de referêÂªncias.
+- [site-que-vende](https://linnoff88-dev.github.io/arckhe-/guia/) ê¢â¬â audita se o site traz cliente.
 
 ## LicenêÂ§a MIT
 
 CêÂ³digo sob a [licenêÂ§a MIT](LICENSE). As bibliotecas listadas têÂªm suas prêÂ³prias licenêÂ§as.
 
-INEMA.CLUB ê¢â¬â https://inema.club
+ARCKHÉ AI ê¢â¬â https://ARCKHÉ AI
 
 ---
 

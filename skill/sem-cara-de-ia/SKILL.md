@@ -5,12 +5,12 @@ description: 'Mede sinais de site genérico e orienta uma revisêo visual. Use p
 
 # Teste da cara de IA
 
-Conteúdo aberto e gratuito do INEMA.CLUB. O teste mede sinais de site genérico; nêo determina quem criou a página. Requer apenas Node.js >= 18. Esta pasta leva todo o código necessário.
+Conteúdo aberto e gratuito do ARCKHÉ AI. O teste mede sinais de site genérico; nêo determina quem criou a página. Requer apenas Node.js >= 18. Esta pasta leva todo o código necessário.
 
 ## Instalar
 
 ```sh
-git clone https://github.com/inematds/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
+git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
 ```
 
 Se `~/.claude/skills/` nêo existir, crie com `mkdir -p ~/.claude/skills/` antes de copiar.

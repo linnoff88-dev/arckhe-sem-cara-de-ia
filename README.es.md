@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![sem-cara-de-ia](guia/assets/banner-es.jpg)](https://inematds.github.io/sem-cara-de-ia/guia/es/)
+[![sem-cara-de-ia](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 Tu sitio hecho con IA parece hecho con IA, y el cliente se da cuenta. La **prueba de la cara de IA** muestra qué corregir y cómo hacerlo.
 
@@ -14,7 +14,7 @@ La prueba mide señales de sitios genéricos; no descubre quién hizo el sitio, 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/sem-cara-de-ia/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 🎬 Video (en portugués): https://www.youtube.com/watch?v=lQ953BUQMjU · Short: https://youtube.com/shorts/Nwhl8Xt11us
 
@@ -23,7 +23,7 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/sem-cara-de
 Con Git y Node.js instalados, ejecuta:
 
 ```sh
-git clone https://github.com/inematds/sem-cara-de-ia
+git clone https://github.com/linnoff88-dev/sem-cara-de-ia
 cd sem-cara-de-ia
 node checar.js exemplos/com-cara-de-ia --sem-cor
 ```
@@ -201,7 +201,7 @@ La skill incluye el verificador y guía a Claude Code para medir, elegir una dir
 
 ```sh
 mkdir -p ~/.claude/skills/
-git clone https://github.com/inematds/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
+git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
 ```
 
 Si ya clonaste el repositorio y estás en la raíz del kit, basta con copiarlo:
@@ -249,11 +249,11 @@ La suite verifica las señales, los ejemplos, el cálculo de contraste y el comp
 
 ## Kits hermanos
 
-- [site-inspirado](https://inematds.github.io/site-inspirado/guia/) — crea el sitio con estilo a partir de referencias.
-- [site-que-vende](https://inematds.github.io/site-que-vende/guia/) — audita si el sitio atrae clientes.
+- [site-inspirado](https://linnoff88-dev.github.io/arckhe-/guia/) — crea el sitio con estilo a partir de referencias.
+- [site-que-vende](https://linnoff88-dev.github.io/arckhe-/guia/) — audita si el sitio atrae clientes.
 
 ## Licencia MIT
 
 Código bajo la [licencia MIT](LICENSE). Las bibliotecas listadas tienen sus propias licencias.
 
-INEMA.CLUB — https://inema.club
+ARCKHÉ AI — https://ARCKHÉ AI
