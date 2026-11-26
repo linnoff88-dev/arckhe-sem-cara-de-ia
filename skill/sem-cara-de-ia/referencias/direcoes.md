@@ -1,8 +1,8 @@
 # Cinco direções visuais
 
-Escolha uma direção pelo negócio e pelo material que ele tem. Use a primeira fonte nos títulos e a segunda no corpo. Os cinco pares abaixo são do Google Fonts e têm licença aberta. A direção orienta a composição; trocar apenas a fonte não resolve uma página genérica.
+Escolha uma direçêo pelo negócio e pelo material que ele tem. Use a primeira fonte nos títulos e a segunda no corpo. Os cinco pares abaixo sêo do Google Fonts e têm licença aberta. A direçêo orienta a composiçêo; trocar apenas a fonte nêo resolve uma página genérica.
 
-Os contrastes abaixo foram calculados com `contraste()` de [cores.js](../scripts/lib/cores.js), com duas casas decimais. Todos os pares texto/fundo e destaque/fundo passam de 4.5:1. A cor de apoio serve para áreas decorativas; se receber texto, confira esse novo par. Em botões com fundo de destaque, use a cor do fundo principal como texto para manter a mesma razão calculada.
+Os contrastes abaixo foram calculados com `contraste()` de [cores.js](../scripts/lib/cores.js), com duas casas decimais. Todos os pares texto/fundo e destaque/fundo passam de 4.5:1. A cor de apoio serve para áreas decorativas; se receber texto, confira esse novo par. Em botões com fundo de destaque, use a cor do fundo principal como texto para manter a mesma razêo calculada.
 
 ## 1. Artesanal editorial
 
@@ -10,18 +10,18 @@ Os contrastes abaixo foram calculados com `contraste()` de [cores.js](../scripts
 - **Fontes:** Fraunces + Source Sans 3.
 - **Paleta:** fundo `#faf6ed`; texto `#30251f`; destaque `#3f5438`; apoio `#d8c4a4`.
 - **Contraste:** texto/fundo **13.81:1**; destaque/fundo **7.68:1**.
-- **Raios:** 0px em divisórias e fotos; 2px em campos e botões; 10px em um bloco de informação complementar.
-- **Topo:** título à esquerda, foto real do trabalho à direita, uma frase sobre material e serviço e um botão com o próximo passo. Identifique cidade e prazo somente quando forem dados confirmados.
-- **Evite:** textura falsa por toda parte, letras decorativas no corpo e transformar cada serviço em um cartão igual.
+- **Raios:** 0px em divisórias e fotos; 2px em campos e botões; 10px em um bloco de informaçêo complementar.
+- **Topo:** título à esquerda, foto real do trabalho à direita, uma frase sobre material e serviço e um botêo com o próximo passo. Identifique cidade e prazo somente quando forem dados confirmados.
+- **Evite:** textura falsa por toda parte, letras decorativas no corpo e transformar cada serviço em um cartêo igual.
 
 ## 2. Técnica e precisa
 
-- **Combina com:** engenharia, manutenção especializada, ferramentas de trabalho e serviços que precisam explicar medidas ou etapas.
+- **Combina com:** engenharia, manutençêo especializada, ferramentas de trabalho e serviços que precisam explicar medidas ou etapas.
 - **Fontes:** Space Grotesk + IBM Plex Sans.
 - **Paleta:** fundo `#f5f7fa`; texto `#182330`; destaque `#1450a0`; apoio `#ccd7e4`.
 - **Contraste:** texto/fundo **14.80:1**; destaque/fundo **7.29:1**.
 - **Raios:** 0px em tabelas e diagramas; 4px em campos e botões; 8px em avisos.
-- **Topo:** título alinhado à esquerda, descrição direta da tarefa e diagrama ou detalhe técnico ao lado. Um botão leva à etapa concreta seguinte; medidas e dados entram com unidades e contexto.
+- **Topo:** título alinhado à esquerda, descriçêo direta da tarefa e diagrama ou detalhe técnico ao lado. Um botêo leva à etapa concreta seguinte; medidas e dados entram com unidades e contexto.
 - **Evite:** números inventados, painéis decorativos que parecem funcionar e efeitos que atrapalham a leitura dos dados.
 
 ## 3. Clássica elegante
@@ -41,7 +41,7 @@ Os contrastes abaixo foram calculados com `contraste()` de [cores.js](../scripts
 - **Paleta:** fundo `#fff8ef`; texto `#342b24`; destaque `#95502c`; apoio `#ead7c2`.
 - **Contraste:** texto/fundo **13.13:1**; destaque/fundo **5.76:1**.
 - **Raios:** 4px em campos; 8px em botões; 12px em fotos e blocos de contato. Pílula apenas em etiqueta curta, se fizer sentido.
-- **Topo:** diga o serviço e a região atendida, mostre uma foto real do local ou da equipe e ofereça uma ação de contato. Horários só entram quando confirmados.
+- **Topo:** diga o serviço e a regiêo atendida, mostre uma foto real do local ou da equipe e ofereça uma açêo de contato. Horários só entram quando confirmados.
 - **Evite:** fotos que fingem ser da equipe, emojis em todos os títulos e botões concorrentes sem prioridade.
 
 ## 5. Ousada e tipográfica
@@ -50,9 +50,9 @@ Os contrastes abaixo foram calculados com `contraste()` de [cores.js](../scripts
 - **Fontes:** Archivo + Archivo Narrow.
 - **Paleta:** fundo `#fff7e6`; texto `#171717`; destaque `#b72b19`; apoio `#eac85b`.
 - **Contraste:** texto/fundo **16.82:1**; destaque/fundo **5.84:1**.
-- **Raios:** 0px em imagens e blocos editoriais; 2px em botões; 4px em campos. Use cantos retos como escolha de composição, sem acrescentar arredondamentos só para mudar a nota.
-- **Topo:** título grande alinhado à esquerda, com quebras intencionais; uma imagem ou palavra em destaque ocupa outro peso na composição. Use Archivo Narrow em textos curtos de apoio, com tamanho confortável.
-- **Evite:** corpo todo condensado, caixa alta em parágrafos, títulos cortados no celular e animação constante.
+- **Raios:** 0px em imagens e blocos editoriais; 2px em botões; 4px em campos. Use cantos retos como escolha de composiçêo, sem acrescentar arredondamentos só para mudar a nota.
+- **Topo:** título grande alinhado à esquerda, com quebras intencionais; uma imagem ou palavra em destaque ocupa outro peso na composiçêo. Use Archivo Narrow em textos curtos de apoio, com tamanho confortável.
+- **Evite:** corpo todo condensado, caixa alta em parágrafos, títulos cortados no celular e animaçêo constante.
 
 ## Reproduzir os cálculos
 
@@ -62,4 +62,4 @@ Na raiz do kit, rode:
 node -e 'const {contraste}=require("./skill/sem-cara-de-ia/scripts/lib/cores"); const paletas=[["artesanal","#faf6ed","#30251f","#3f5438"],["tecnica","#f5f7fa","#182330","#1450a0"],["classica","#faf7f2","#28232b","#78334b"],["acolhedora","#fff8ef","#342b24","#95502c"],["ousada","#fff7e6","#171717","#b72b19"]]; for(const [nome,fundo,texto,destaque] of paletas) console.log(nome, "texto/fundo",contraste(texto,fundo).toFixed(2),"destaque/fundo",contraste(destaque,fundo).toFixed(2));'
 ```
 
-Depois de aplicar a direção, rode o checador no HTML final e abra a página em celular e desktop. Os pares calculados aqui não cobrem fundos sobrepostos, fotos, transparências nem estados de interação. Se faltar informação do negócio, use `[PREENCHA: ...]`.
+Depois de aplicar a direçêo, rode o checador no HTML final e abra a página em celular e desktop. Os pares calculados aqui nêo cobrem fundos sobrepostos, fotos, transparências nem estados de interaçêo. Se faltar informaçêo do negócio, use `[PREENCHA: ...]`.

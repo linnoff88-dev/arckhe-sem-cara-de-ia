@@ -39,7 +39,7 @@ Nota: 0 de 10   (10 = sem cara de IA · abaixo de 7 = o visitante percebe)
 DISPAROU  1. Gradiente roxo → azul  (-1.5)
           medido: linear-gradient(135deg, #7c3aed, #2563eb) em .hero
           onde: .hero
-          por quê: É o fundo padrão de mil sites gerados; o olho reconhece antes de ler.
+          por quê: É o fundo padrêo de mil sites gerados; o olho reconhece antes de ler.
           corrija: Use uma cor da marca do negócio, fundo liso ou foto real. Gradiente só se tiver motivo, como céu ou luz.
 DISPAROU  2. Uma fonte só  (-1.5)
           medido: Inter
@@ -52,7 +52,7 @@ DISPAROU  3. Emoji como ícone  (-1)
           por quê: Emojis no lugar de ícones parecem um enfeite automático e mudam de aparência em cada aparelho.
           corrija: Use ícones de traço de um conjunto só, em SVG inline (Lucide ou Tabler), com a mesma espessura, ou nenhum ícone.
 DISPAROU  4. Três cards iguais  (-1.5)
-          medido: 3 irmãos em article.card
+          medido: 3 irmêos em article.card
           onde: article.card
           por quê: A grade de cartões idênticos dá o mesmo peso a tudo e lembra um modelo pronto.
           corrija: Quebre a grade: um item maior em destaque, lista com número, foto real ou texto corrido. Nem tudo precisa ser card.
@@ -60,12 +60,12 @@ DISPAROU  5. Hero centralizado com dois botões  (-1.5)
           medido: Comece agora + Saiba mais
           onde: section.hero
           por quê: O bloco centralizado com dois convites vagos poderia pertencer a qualquer empresa.
-          corrija: Diga para quem é e o que a pessoa ganha. Use UM botão com próximo passo concreto, como “Pedir orçamento pelo WhatsApp”, e texto à esquerda com foto do trabalho.
+          corrija: Diga para quem é e o que a pessoa ganha. Use UM botêo com próximo passo concreto, como “Pedir orçamento pelo WhatsApp”, e texto à esquerda com foto do trabalho.
 DISPAROU  6. Frases clichê  (-1)
           medido: 7 ocorrências: revolucione; potencialize; solucoes inovadoras; transforme sua; eleve; proximo nivel; solucao completa
           onde: texto visível
-          por quê: Promessas vagas ocupam o lugar da informação que ajuda o cliente a decidir.
-          corrija: Troque por fato concreto do negócio: prazo, preço, lugar e quem atende. Se faltar informação, marque [PREENCHA: ...].
+          por quê: Promessas vagas ocupam o lugar da informaçêo que ajuda o cliente a decidir.
+          corrija: Troque por fato concreto do negócio: prazo, preço, lugar e quem atende. Se faltar informaçêo, marque [PREENCHA: ...].
 DISPAROU  7. Contraste  (-1)
           medido: #9ca3af sobre #ffffff = 2.54:1 (3 pares medidos; meta: 4.5:1)
           onde: .claro
@@ -74,10 +74,10 @@ DISPAROU  7. Contraste  (-1)
 DISPAROU  8. Mesmo raio em tudo  (-1)
           medido: 5 elementos/regras; valores: 16px (pílulas e círculos excluídos)
           onde: .hero; .botao; .secundario; .card; .faixa
-          por quê: Arredondar tudo do mesmo jeito deixa campos, cartões e painéis sem função visual própria.
-          corrija: Use escala com intenção: 2–4px em campos e tabelas, 8–12px em cartões, pílula só em etiqueta; ou cantos retos no estilo editorial.
+          por quê: Arredondar tudo do mesmo jeito deixa campos, cartões e painéis sem funçêo visual própria.
+          corrija: Use escala com intençêo: 2–4px em campos e tabelas, 8–12px em cartões, pílula só em etiqueta; ou cantos retos no estilo editorial.
 
-O que ele não enxerga: página montada por JavaScript, imagens (pixels), CSS de CDN externa. React/Vue sem HTML pronto: use HTML estático/pré-renderizado do build, por exemplo dist/index.html; um build só com uma div vazia continua sem conteúdo para medir.
+O que ele nêo enxerga: página montada por JavaScript, imagens (pixels), CSS de CDN externa. React/Vue sem HTML pronto: use HTML estático/pré-renderizado do build, por exemplo dist/index.html; um build só com uma div vazia continua sem conteúdo para medir.
 ```
 
 El código de salida es 0 para una nota >= 7, 1 para una nota por debajo de 7 y 2 para un error de uso o lectura. Por lo tanto, la salida 1 en este ejemplo es la esperada.
@@ -114,13 +114,13 @@ ok        1. Gradiente roxo → azul  (nenhum gradiente roxo → azul encontrado
 ok        2. Uma fonte só  (Source Sans 3, Fraunces)
 ok        3. Emoji como ícone  (0 ícones: nenhum)
 ok        4. Três cards iguais  (nenhum grupo de três cards com sombra e raio ≥ 8px)
-ok        5. Hero centralizado com dois botões  (não encontrou dois botões genéricos lado a lado no topo centralizado)
+ok        5. Hero centralizado com dois botões  (nêo encontrou dois botões genéricos lado a lado no topo centralizado)
 ok        6. Frases clichê  (0 ocorrências: nenhuma)
 ok        7. Contraste  (#ffffff sobre #354a35 = 9.62:1 (4 pares medidos; meta: 4.5:1))
 ok        8. Mesmo raio em tudo  (3 elementos/regras; valores: 2px, 10px (pílulas e círculos excluídos))
 
 CSS externo ignorado: https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Source+Sans+3:wght@400;600&display=swap
-O que ele não enxerga: página montada por JavaScript, imagens (pixels), CSS de CDN externa. React/Vue sem HTML pronto: use HTML estático/pré-renderizado do build, por exemplo dist/index.html; um build só com uma div vazia continua sem conteúdo para medir.
+O que ele nêo enxerga: página montada por JavaScript, imagens (pixels), CSS de CDN externa. React/Vue sem HTML pronto: use HTML estático/pré-renderizado do build, por exemplo dist/index.html; um build só com uma div vazia continua sem conteúdo para medir.
 ```
 
 </details>
@@ -135,7 +135,7 @@ Nota: 0 de 10   (10 = sem cara de IA · abaixo de 7 = o visitante percebe)
 DISPAROU  1. Gradiente roxo → azul  (-1.5)
           medido: from-violet-600 to-blue-500 em section.text-center.bg-linear-to-r.bg-gradient-to-r.from-violet-600.to-blue-500.rounded-2xl.p-16
           onde: section.text-center.bg-linear-to-r.bg-gradient-to-r.from-violet-600.to-blue-500.rounded-2xl.p-16
-          por quê: É o fundo padrão de mil sites gerados; o olho reconhece antes de ler.
+          por quê: É o fundo padrêo de mil sites gerados; o olho reconhece antes de ler.
           corrija: Use uma cor da marca do negócio, fundo liso ou foto real. Gradiente só se tiver motivo, como céu ou luz.
 DISPAROU  2. Uma fonte só  (-1.5)
           medido: sans-serif
@@ -148,7 +148,7 @@ DISPAROU  3. Emoji como ícone  (-1)
           por quê: Emojis no lugar de ícones parecem um enfeite automático e mudam de aparência em cada aparelho.
           corrija: Use ícones de traço de um conjunto só, em SVG inline (Lucide ou Tabler), com a mesma espessura, ou nenhum ícone.
 DISPAROU  4. Três cards iguais  (-1.5)
-          medido: 3 irmãos em article.rounded-2xl.shadow-lg.p-6
+          medido: 3 irmêos em article.rounded-2xl.shadow-lg.p-6
           onde: article.rounded-2xl.shadow-lg.p-6
           por quê: A grade de cartões idênticos dá o mesmo peso a tudo e lembra um modelo pronto.
           corrija: Quebre a grade: um item maior em destaque, lista com número, foto real ou texto corrido. Nem tudo precisa ser card.
@@ -156,12 +156,12 @@ DISPAROU  5. Hero centralizado com dois botões  (-1.5)
           medido: Comece agora + Saiba mais
           onde: section.text-center.bg-linear-to-r.bg-gradient-to-r.from-violet-600.to-blue-500.rounded-2xl.p-16
           por quê: O bloco centralizado com dois convites vagos poderia pertencer a qualquer empresa.
-          corrija: Diga para quem é e o que a pessoa ganha. Use UM botão com próximo passo concreto, como “Pedir orçamento pelo WhatsApp”, e texto à esquerda com foto do trabalho.
+          corrija: Diga para quem é e o que a pessoa ganha. Use UM botêo com próximo passo concreto, como “Pedir orçamento pelo WhatsApp”, e texto à esquerda com foto do trabalho.
 DISPAROU  6. Frases clichê  (-1)
           medido: 6 ocorrências: revolucione; potencialize; solucoes inovadoras; transforme sua; eleve; solucao completa
           onde: texto visível
-          por quê: Promessas vagas ocupam o lugar da informação que ajuda o cliente a decidir.
-          corrija: Troque por fato concreto do negócio: prazo, preço, lugar e quem atende. Se faltar informação, marque [PREENCHA: ...].
+          por quê: Promessas vagas ocupam o lugar da informaçêo que ajuda o cliente a decidir.
+          corrija: Troque por fato concreto do negócio: prazo, preço, lugar e quem atende. Se faltar informaçêo, marque [PREENCHA: ...].
 DISPAROU  7. Contraste  (-1)
           medido: #9ca3af sobre #ffffff = 2.54:1 (2 pares medidos; meta: 4.5:1)
           onde: p.text-gray-400
@@ -170,10 +170,10 @@ DISPAROU  7. Contraste  (-1)
 DISPAROU  8. Mesmo raio em tudo  (-1)
           medido: 6 elementos/regras; valores: 16px (pílulas e círculos excluídos)
           onde: section.text-center.bg-linear-to-r.bg-gradient-to-r.from-violet-600.to-blue-500.rounded-2xl.p-16; a.rounded-2xl.bg-white.p-4; a.rounded-2xl.bg-white.p-4; article.rounded-2xl.shadow-lg.p-6; article.rounded-2xl.shadow-lg.p-6; article.rounded-2xl.shadow-lg.p-6
-          por quê: Arredondar tudo do mesmo jeito deixa campos, cartões e painéis sem função visual própria.
-          corrija: Use escala com intenção: 2–4px em campos e tabelas, 8–12px em cartões, pílula só em etiqueta; ou cantos retos no estilo editorial.
+          por quê: Arredondar tudo do mesmo jeito deixa campos, cartões e painéis sem funçêo visual própria.
+          corrija: Use escala com intençêo: 2–4px em campos e tabelas, 8–12px em cartões, pílula só em etiqueta; ou cantos retos no estilo editorial.
 
-O que ele não enxerga: página montada por JavaScript, imagens (pixels), CSS de CDN externa. React/Vue sem HTML pronto: use HTML estático/pré-renderizado do build, por exemplo dist/index.html; um build só com uma div vazia continua sem conteúdo para medir.
+O que ele nêo enxerga: página montada por JavaScript, imagens (pixels), CSS de CDN externa. React/Vue sem HTML pronto: use HTML estático/pré-renderizado do build, por exemplo dist/index.html; um build só com uma div vazia continua sem conteúdo para medir.
 ```
 
 </details>
