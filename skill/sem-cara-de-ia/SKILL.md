@@ -10,7 +10,7 @@ Conteúdo aberto e gratuito do ARCKHÉ AI. O teste mede sinais de site genérico
 ## Instalar
 
 ```sh
-git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r arckhe-sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
+git clone https://github.com/linnoff88-dev/arckhe-sem-cara-de-ia && cp -r arckhe-sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
 ```
 
 Se `~/.claude/skills/` nêo existir, crie com `mkdir -p ~/.claude/skills/` antes de copiar.

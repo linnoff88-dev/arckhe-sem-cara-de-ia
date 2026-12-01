@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![sem-cara-de-ia](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![sem-cara-de-ia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/en/)
 
 Your AI-built website looks AI-generated, and customers notice. The **AI look test** shows what to fix and how.
 
@@ -14,7 +14,7 @@ The test measures signs of a generic website; it does not identify who made the 
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/en/**
 
 🎬 Video (in Portuguese): https://www.youtube.com/watch?v=lQ953BUQMjU · Short: https://youtube.com/shorts/Nwhl8Xt11us
 
@@ -23,7 +23,7 @@ Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/a
 With Git and Node.js installed, run:
 
 ```sh
-git clone https://github.com/linnoff88-dev/sem-cara-de-ia
+git clone https://github.com/linnoff88-dev/arckhe-sem-cara-de-ia
 cd sem-cara-de-ia
 node checar.js exemplos/com-cara-de-ia --sem-cor
 ```
@@ -201,7 +201,7 @@ The skill includes the checker and guides Claude Code to measure, choose a direc
 
 ```sh
 mkdir -p ~/.claude/skills/
-git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r arckhe-sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
+git clone https://github.com/linnoff88-dev/arckhe-sem-cara-de-ia && cp -r arckhe-sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
 ```
 
 If you have already cloned the kit and are in its root directory, just copy it:
@@ -249,8 +249,8 @@ The suite checks the signs, examples, contrast calculation, and command-line beh
 
 ## Sibling kits
 
-- [site-inspirado](https://linnoff88-dev.github.io/arckhe-/guia/) — creates a website with a style based on references.
-- [site-que-vende](https://linnoff88-dev.github.io/arckhe-/guia/) — audits whether a website brings in customers.
+- [site-inspirado](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/) — creates a website with a style based on references.
+- [site-que-vende](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/) — audits whether a website brings in customers.
 
 ## MIT License
 
