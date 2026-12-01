@@ -1,8 +1,8 @@
 ï»¿# sem-cara-de-ia
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -197,7 +197,7 @@ A nota comeêÂ§a em 10 e perde o peso de cada sinal disparado uma vez, indep
 | Contraste | 1 | Algum par texto/fundo medido abaixo de 4.5:1. |
 | Mesmo raio em tudo | 1 | Cinco ou mais regras/classes de raio aceitas, todas com um êÂºnico valor normalizado. |
 
-Consulte as [regras exatas, motivos e correêÂ§êÂµes](skill/sem-cara-de-ia/referencias/sinais.md). Os sinais orientam uma revisêÂ£o; uma escolha visual pode ter motivo mesmo quando dispara uma regra.
+Consulte as [regras exatas, motivos e correêÂ§êÂµes](skill/arckhe-sem-cara-de-ia/referencias/sinais.md). Os sinais orientam uma revisêÂ£o; uma escolha visual pode ter motivo mesmo quando dispara uma regra.
 
 ## A skill para o Claude Code
 
@@ -205,7 +205,7 @@ A skill leva o checador junto e orienta o Claude Code a medir, escolher uma dire
 
 ```sh
 mkdir -p ~/.claude/skills/
-git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
+git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r arckhe-sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
 ```
 
 Se jêÂ¡ clonou e estêÂ¡ na raiz do kit, basta copiar:
@@ -217,7 +217,7 @@ cp -r skill/sem-cara-de-ia ~/.claude/skills/
 
 Na sessêÂ£o do Claude Code, peêÂ§a: ê¢â¬ÅTira a cara de IA do meu site usando a skill sem-cara-de-ia. O HTML estêÂ¡ em [caminho].ê¢â¬Â A skill preserva o original numa cêÂ³pia ou branch, mantêÂ©m as funêÂ§êÂµes e marca fatos ausentes com `[PREENCHA: ...]`.
 
-Veja as [instruêÂ§êÂµes da skill](skill/sem-cara-de-ia/SKILL.md) e as [cinco direêÂ§êÂµes visuais](skill/sem-cara-de-ia/referencias/direcoes.md). A meta da revisêÂ£o êÂ© nota >= 8 e nenhum contraste medido abaixo de 4.5:1, com conferêÂªncia no navegador.
+Veja as [instruêÂ§êÂµes da skill](skill/arckhe-sem-cara-de-ia/SKILL.md) e as [cinco direêÂ§êÂµes visuais](skill/arckhe-sem-cara-de-ia/referencias/direcoes.md). A meta da revisêÂ£o êÂ© nota >= 8 e nenhum contraste medido abaixo de 4.5:1, com conferêÂªncia no navegador.
 
 ## Bibliotecas de UI
 
@@ -237,7 +237,7 @@ Uma nota alta nêÂ£o comprova acessibilidade completa, qualidade do conteê�
 1. **ê°Å¸Â§Â  vocêÂª ê¢â¬â indique o site e preserve o original.** Trabalhe numa cêÂ³pia ou, em um repositêÂ³rio Git, use `git switch -c revisao-visual`. Separe fatos confirmados, fotos prêÂ³prias e o prêÂ³ximo passo que a pessoa deve dar. Se o site depende de JavaScript, obtenha HTML prêÂ©-renderizado pelo processo do projeto.
 2. **ê¢Å¡â¢ê¯Â¸Â script ê¢â¬â meêÂ§a o antes.** Rode `node checar.js caminho/do/site --md consertar.md --sem-cor`. Substitua o caminho pelo seu HTML ou pasta. Guarde a nota e leia as mediêÂ§êÂµes; nota baixa produz saêÂ­da 1.
 3. **ê°Å¸Â§Â  vocêÂª êÂ· ê°Å¸Â¤â Claude Code com a skill ê¢â¬â escolha uma direêÂ§êÂ£o.** Na sessêÂ£o, peêÂ§a: ê¢â¬ÅUse a skill sem-cara-de-ia no site em [caminho], leia consertar.md e explique qual direêÂ§êÂ£o visual combina com este negêÂ³cio.ê¢â¬Â Escolha uma das cinco direêÂ§êÂµes; se nêÂ£o indicar, a skill escolhe e explica a razêÂ£o.
-4. **ê°Å¸Â¤â Claude Code com a skill ê¢â¬â revise a cêÂ³pia.** PeêÂ§a: ê¢â¬ÅAplique essa direêÂ§êÂ£o no visual e nos textos genêÂ©ricos, preserve as funêÂ§êÂµes e marque dados ausentes com [PREENCHA: ...].ê¢â¬Â O agente edita os arquivos e usa `node ~/.claude/skills/sem-cara-de-ia/scripts/checar.js caminho/do/site --md consertar.md --sem-cor` para conferir a revisêÂ£o.
+4. **ê°Å¸Â¤â Claude Code com a skill ê¢â¬â revise a cêÂ³pia.** PeêÂ§a: ê¢â¬ÅAplique essa direêÂ§êÂ£o no visual e nos textos genêÂ©ricos, preserve as funêÂ§êÂµes e marque dados ausentes com [PREENCHA: ...].ê¢â¬Â O agente edita os arquivos e usa `node ~/.claude/skills/arckhe-sem-cara-de-ia/scripts/checar.js caminho/do/site --md consertar.md --sem-cor` para conferir a revisêÂ£o.
 5. **ê¢Å¡â¢ê¯Â¸Â script êÂ· ê°Å¸Â¤â Claude Code com a skill ê¢â¬â compare.** Repita o comando do passo anterior apêÂ³s os ajustes, buscando nota >= 8 e nenhum contraste medido < 4.5:1. O agente mostra as notas antes/depois e o que mudou. Se nêÂ£o houver HTML ou contraste mensurêÂ¡vel, registre a lacuna.
 6. **ê°Å¸Â§Â  vocêÂª ê¢â¬â confira a pêÂ¡gina real.** Abra o resultado no navegador em celular e desktop; leia, navegue e teste os botêÂµes. Preencha os fatos pendentes. Rode `node checar.js caminho/do/site --sem-cor` apêÂ³s os êÂºltimos ajustes e considere a nota junto com essa conferêÂªncia.
 
@@ -265,6 +265,6 @@ ARCKHÉ AI ê¢â¬â https://ARCKHÉ AI
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

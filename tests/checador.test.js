@@ -1,5 +1,5 @@
 const {test}=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const os=require('node:os');const path=require('node:path');const {spawnSync}=require('node:child_process');
-const {analisar,carregar}=require('../skill/sem-cara-de-ia/scripts/lib/documento');const {sinais,avaliar}=require('../skill/sem-cara-de-ia/scripts/lib/sinais');const {contraste}=require('../skill/sem-cara-de-ia/scripts/lib/cores');
+const {analisar,carregar}=require('../skill/arckhe-sem-cara-de-ia/scripts/lib/documento');const {sinais,avaliar}=require('../skill/arckhe-sem-cara-de-ia/scripts/lib/sinais');const {contraste}=require('../skill/arckhe-sem-cara-de-ia/scripts/lib/cores');
 const medir=(id,html)=>sinais.find(s=>s.id===id).medir(analisar(html));
 for(const s of sinais)for(const dispara of [true,false])test(`${s.id}: ${dispara?'dispara':'nêo dispara'}`,async()=>{const d=await carregar(path.join(__dirname,'fixtures',s.id+(dispara?'-dispara':'-nao-dispara')+'.html'));assert.equal(s.medir(d).disparou,dispara);});
 test('pesos somam 10',()=>assert.equal(sinais.reduce((n,s)=>n+s.peso,0),10));

@@ -193,7 +193,7 @@ La nota empieza en 10 y pierde el peso de cada señal activada una vez, sin impo
 | Contraste | 1 | Algún par de texto/fondo medido por debajo de 4.5:1. |
 | El mismo radio en todo | 1 | Cinco o más reglas/clases de radio aceptadas, todas con un único valor normalizado. |
 
-Consulta las [reglas exactas, los motivos y las correcciones](skill/sem-cara-de-ia/referencias/sinais.md). Las señales orientan una revisión; una elección visual puede tener una razón aunque active una regla.
+Consulta las [reglas exactas, los motivos y las correcciones](skill/arckhe-sem-cara-de-ia/referencias/sinais.md). Las señales orientan una revisión; una elección visual puede tener una razón aunque active una regla.
 
 ## La skill para Claude Code
 
@@ -201,7 +201,7 @@ La skill incluye el verificador y guía a Claude Code para medir, elegir una dir
 
 ```sh
 mkdir -p ~/.claude/skills/
-git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
+git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r arckhe-sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
 ```
 
 Si ya clonaste el repositorio y estás en la raíz del kit, basta con copiarlo:
@@ -213,7 +213,7 @@ cp -r skill/sem-cara-de-ia ~/.claude/skills/
 
 En la sesión de Claude Code, pide: “Quita la cara de IA de mi sitio con la skill sem-cara-de-ia. El HTML está en [ruta].” La skill conserva el original en una copia o rama, mantiene las funciones y marca los datos faltantes con `[PREENCHA: ...]`.
 
-Consulta las [instrucciones de la skill](skill/sem-cara-de-ia/SKILL.md) y las [cinco direcciones visuales](skill/sem-cara-de-ia/referencias/direcoes.md). La meta de la revisión es una nota >= 8 y ningún contraste medido por debajo de 4.5:1, con verificación en el navegador.
+Consulta las [instrucciones de la skill](skill/arckhe-sem-cara-de-ia/SKILL.md) y las [cinco direcciones visuales](skill/arckhe-sem-cara-de-ia/referencias/direcoes.md). La meta de la revisión es una nota >= 8 y ningún contraste medido por debajo de 4.5:1, con verificación en el navegador.
 
 ## Bibliotecas de UI
 
@@ -233,7 +233,7 @@ Una nota alta no demuestra accesibilidad completa, calidad del contenido ni resu
 1. **🧠 tú — indica el sitio y conserva el original.** Trabaja en una copia o, en un repositorio Git, usa `git switch -c revisao-visual`. Separa los datos confirmados, las fotos propias y el siguiente paso que debe dar la persona. Si el sitio depende de JavaScript, obtén HTML prerenderizado mediante el proceso del proyecto.
 2. **⚙️ script — mide el antes.** Ejecuta `node checar.js caminho/do/site --md consertar.md --sem-cor`. Sustituye la ruta por la de tu HTML o carpeta. Guarda la nota y lee las mediciones; una nota baja produce la salida 1.
 3. **🧠 tú · 🤖 Claude Code con la skill — elige una dirección.** En la sesión, pide: “Usa la skill sem-cara-de-ia en el sitio de [ruta], lee consertar.md y explica qué dirección visual combina con este negocio.” Elige una de las cinco direcciones; si no indicas ninguna, la skill elige y explica el motivo.
-4. **🤖 Claude Code con la skill — revisa la copia.** Pide: “Aplica esa dirección al diseño y a los textos genéricos, conserva las funciones y marca los datos faltantes con [PREENCHA: ...].” El agente edita los archivos y usa `node ~/.claude/skills/sem-cara-de-ia/scripts/checar.js caminho/do/site --md consertar.md --sem-cor` para verificar la revisión.
+4. **🤖 Claude Code con la skill — revisa la copia.** Pide: “Aplica esa dirección al diseño y a los textos genéricos, conserva las funciones y marca los datos faltantes con [PREENCHA: ...].” El agente edita los archivos y usa `node ~/.claude/skills/arckhe-sem-cara-de-ia/scripts/checar.js caminho/do/site --md consertar.md --sem-cor` para verificar la revisión.
 5. **⚙️ script · 🤖 Claude Code con la skill — compara.** Repite el comando del paso anterior después de los ajustes, buscando una nota >= 8 y ningún contraste medido < 4.5:1. El agente muestra las notas antes/después y qué cambió. Si no hay HTML o no se puede medir el contraste, registra la limitación.
 6. **🧠 tú — revisa la página real.** Abre el resultado en el navegador en un celular y una computadora; lee, navega y prueba los botones. Completa los datos pendientes. Ejecuta `node checar.js caminho/do/site --sem-cor` después de los últimos ajustes y considera la nota junto con esta revisión.
 

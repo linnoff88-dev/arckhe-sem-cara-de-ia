@@ -193,7 +193,7 @@ The score starts at 10 and loses the weight of each triggered sign once, regardl
 | Contrast | 1 | Any measured text/background pair below 4.5:1. |
 | Same radius everywhere | 1 | Five or more accepted radius rules/classes, all with one normalized value. |
 
-See the [exact rules, reasons, and fixes](skill/sem-cara-de-ia/referencias/sinais.md). The signs guide a review; a visual choice may have a reason even when it triggers a rule.
+See the [exact rules, reasons, and fixes](skill/arckhe-sem-cara-de-ia/referencias/sinais.md). The signs guide a review; a visual choice may have a reason even when it triggers a rule.
 
 ## The Claude Code skill
 
@@ -201,7 +201,7 @@ The skill includes the checker and guides Claude Code to measure, choose a direc
 
 ```sh
 mkdir -p ~/.claude/skills/
-git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
+git clone https://github.com/linnoff88-dev/sem-cara-de-ia && cp -r arckhe-sem-cara-de-ia/skill/sem-cara-de-ia ~/.claude/skills/
 ```
 
 If you have already cloned the kit and are in its root directory, just copy it:
@@ -213,7 +213,7 @@ cp -r skill/sem-cara-de-ia ~/.claude/skills/
 
 In the Claude Code session, ask: “Remove the AI look from my website using the sem-cara-de-ia skill. The HTML is at [path].” The skill preserves the original in a copy or branch, keeps the functionality, and marks missing facts with `[PREENCHA: ...]`.
 
-See the [skill instructions](skill/sem-cara-de-ia/SKILL.md) and the [five visual directions](skill/sem-cara-de-ia/referencias/direcoes.md). The review target is a score >= 8 and no measured contrast below 4.5:1, with a browser check.
+See the [skill instructions](skill/arckhe-sem-cara-de-ia/SKILL.md) and the [five visual directions](skill/arckhe-sem-cara-de-ia/referencias/direcoes.md). The review target is a score >= 8 and no measured contrast below 4.5:1, with a browser check.
 
 ## UI libraries
 
@@ -233,7 +233,7 @@ A high score does not prove full accessibility, content quality, or business res
 1. **🧠 you — identify the site and preserve the original.** Work on a copy or, in a Git repository, use `git switch -c revisao-visual`. Separate confirmed facts, your own photos, and the next step the visitor should take. If the site depends on JavaScript, obtain pre-rendered HTML through the project's process.
 2. **⚙️ script — measure the before.** Run `node checar.js caminho/do/site --md consertar.md --sem-cor`. Replace the path with your HTML file or folder. Save the score and read the measurements; a low score returns exit code 1.
 3. **🧠 you · 🤖 Claude Code with the skill — choose a direction.** In the session, ask: “Use the sem-cara-de-ia skill on the website at [path], read consertar.md, and explain which visual direction suits this business.” Choose one of the five directions; if you don't specify one, the skill chooses and explains why.
-4. **🤖 Claude Code with the skill — review the copy.** Ask: “Apply this direction to the visuals and generic text, preserve the functionality, and mark missing data with [PREENCHA: ...].” The agent edits the files and uses `node ~/.claude/skills/sem-cara-de-ia/scripts/checar.js caminho/do/site --md consertar.md --sem-cor` to check the revision.
+4. **🤖 Claude Code with the skill — review the copy.** Ask: “Apply this direction to the visuals and generic text, preserve the functionality, and mark missing data with [PREENCHA: ...].” The agent edits the files and uses `node ~/.claude/skills/arckhe-sem-cara-de-ia/scripts/checar.js caminho/do/site --md consertar.md --sem-cor` to check the revision.
 5. **⚙️ script · 🤖 Claude Code with the skill — compare.** Repeat the command from the previous step after the changes, aiming for a score >= 8 and no measured contrast < 4.5:1. The agent shows the before and after scores and what changed. If there is no HTML or measurable contrast, record the gap.
 6. **🧠 you — check the real page.** Open the result in a browser on mobile and desktop; read it, navigate, and test the buttons. Fill in any missing facts. Run `node checar.js caminho/do/site --sem-cor` after the final changes and consider the score alongside this check.
 

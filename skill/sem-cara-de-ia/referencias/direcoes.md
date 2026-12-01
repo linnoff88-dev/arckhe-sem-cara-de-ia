@@ -59,7 +59,7 @@ Os contrastes abaixo foram calculados com `contraste()` de [cores.js](../scripts
 Na raiz do kit, rode:
 
 ```sh
-node -e 'const {contraste}=require("./skill/sem-cara-de-ia/scripts/lib/cores"); const paletas=[["artesanal","#faf6ed","#30251f","#3f5438"],["tecnica","#f5f7fa","#182330","#1450a0"],["classica","#faf7f2","#28232b","#78334b"],["acolhedora","#fff8ef","#342b24","#95502c"],["ousada","#fff7e6","#171717","#b72b19"]]; for(const [nome,fundo,texto,destaque] of paletas) console.log(nome, "texto/fundo",contraste(texto,fundo).toFixed(2),"destaque/fundo",contraste(destaque,fundo).toFixed(2));'
+node -e 'const {contraste}=require("./skill/arckhe-sem-cara-de-ia/scripts/lib/cores"); const paletas=[["artesanal","#faf6ed","#30251f","#3f5438"],["tecnica","#f5f7fa","#182330","#1450a0"],["classica","#faf7f2","#28232b","#78334b"],["acolhedora","#fff8ef","#342b24","#95502c"],["ousada","#fff7e6","#171717","#b72b19"]]; for(const [nome,fundo,texto,destaque] of paletas) console.log(nome, "texto/fundo",contraste(texto,fundo).toFixed(2),"destaque/fundo",contraste(destaque,fundo).toFixed(2));'
 ```
 
 Depois de aplicar a direçêo, rode o checador no HTML final e abra a página em celular e desktop. Os pares calculados aqui nêo cobrem fundos sobrepostos, fotos, transparências nem estados de interaçêo. Se faltar informaçêo do negócio, use `[PREENCHA: ...]`.
