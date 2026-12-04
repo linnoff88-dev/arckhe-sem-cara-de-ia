@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![sem-cara-de-ia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/en/)
+[![sem-cara-de-ia](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/)](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/en/)
 
 Your AI-built website looks AI-generated, and customers notice. The **AI look test** shows what to fix and how.
 
@@ -193,7 +193,7 @@ The score starts at 10 and loses the weight of each triggered sign once, regardl
 | Contrast | 1 | Any measured text/background pair below 4.5:1. |
 | Same radius everywhere | 1 | Five or more accepted radius rules/classes, all with one normalized value. |
 
-See the [exact rules, reasons, and fixes](skill/arckhe-sem-cara-de-ia/referencias/sinais.md). The signs guide a review; a visual choice may have a reason even when it triggers a rule.
+See the [exact rules, reasons, and fixes](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/). The signs guide a review; a visual choice may have a reason even when it triggers a rule.
 
 ## The Claude Code skill
 
@@ -213,7 +213,7 @@ cp -r skill/sem-cara-de-ia ~/.claude/skills/
 
 In the Claude Code session, ask: “Remove the AI look from my website using the sem-cara-de-ia skill. The HTML is at [path].” The skill preserves the original in a copy or branch, keeps the functionality, and marks missing facts with `[PREENCHA: ...]`.
 
-See the [skill instructions](skill/arckhe-sem-cara-de-ia/SKILL.md) and the [five visual directions](skill/arckhe-sem-cara-de-ia/referencias/direcoes.md). The review target is a score >= 8 and no measured contrast below 4.5:1, with a browser check.
+See the [skill instructions](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/) and the [five visual directions](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/). The review target is a score >= 8 and no measured contrast below 4.5:1, with a browser check.
 
 ## UI libraries
 

@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![sem-cara-de-ia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/es/)
+[![sem-cara-de-ia](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/)](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/guia/es/)
 
 Tu sitio hecho con IA parece hecho con IA, y el cliente se da cuenta. La **prueba de la cara de IA** muestra qué corregir y cómo hacerlo.
 
@@ -193,7 +193,7 @@ La nota empieza en 10 y pierde el peso de cada señal activada una vez, sin impo
 | Contraste | 1 | Algún par de texto/fondo medido por debajo de 4.5:1. |
 | El mismo radio en todo | 1 | Cinco o más reglas/clases de radio aceptadas, todas con un único valor normalizado. |
 
-Consulta las [reglas exactas, los motivos y las correcciones](skill/arckhe-sem-cara-de-ia/referencias/sinais.md). Las señales orientan una revisión; una elección visual puede tener una razón aunque active una regla.
+Consulta las [reglas exactas, los motivos y las correcciones](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/). Las señales orientan una revisión; una elección visual puede tener una razón aunque active una regla.
 
 ## La skill para Claude Code
 
@@ -213,7 +213,7 @@ cp -r skill/sem-cara-de-ia ~/.claude/skills/
 
 En la sesión de Claude Code, pide: “Quita la cara de IA de mi sitio con la skill sem-cara-de-ia. El HTML está en [ruta].” La skill conserva el original en una copia o rama, mantiene las funciones y marca los datos faltantes con `[PREENCHA: ...]`.
 
-Consulta las [instrucciones de la skill](skill/arckhe-sem-cara-de-ia/SKILL.md) y las [cinco direcciones visuales](skill/arckhe-sem-cara-de-ia/referencias/direcoes.md). La meta de la revisión es una nota >= 8 y ningún contraste medido por debajo de 4.5:1, con verificación en el navegador.
+Consulta las [instrucciones de la skill](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/) y las [cinco direcciones visuales](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/). La meta de la revisión es una nota >= 8 y ningún contraste medido por debajo de 4.5:1, con verificación en el navegador.
 
 ## Bibliotecas de UI
 

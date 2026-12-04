@@ -191,7 +191,7 @@ A nota começa em 10 e perde o peso de cada sinal disparado uma vez, independent
 | Contraste | 1 | Algum par texto/fundo medido abaixo de 4.5:1. |
 | Mesmo raio em tudo | 1 | Cinco ou mais regras/classes de raio aceitas, todas com um único valor normalizado. |
 
-Consulte as [regras exatas, motivos e correções](skill/arckhe-sem-cara-de-ia/referencias/sinais.md). Os sinais orientam uma revisão; uma escolha visual pode ter motivo mesmo quando dispara uma regra.
+Consulte as [regras exatas, motivos e correções](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/). Os sinais orientam uma revisão; uma escolha visual pode ter motivo mesmo quando dispara uma regra.
 
 ## A skill para o Claude Code
 
@@ -211,7 +211,7 @@ cp -r skill/sem-cara-de-ia ~/.claude/skills/
 
 Na sessão do Claude Code, peça: “Tira a cara de IA do meu site usando a skill sem-cara-de-ia. O HTML está em [caminho].” A skill preserva o original numa cópia ou branch, mantém as funções e marca fatos ausentes com `[PREENCHA: ...]`.
 
-Veja as [instruções da skill](skill/arckhe-sem-cara-de-ia/SKILL.md) e as [cinco direções visuais](skill/arckhe-sem-cara-de-ia/referencias/direcoes.md). A meta da revisão é nota >= 8 e nenhum contraste medido abaixo de 4.5:1, com conferência no navegador.
+Veja as [instruções da skill](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/) e as [cinco direções visuais](https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/). A meta da revisão é nota >= 8 e nenhum contraste medido abaixo de 4.5:1, com conferência no navegador.
 
 ## Bibliotecas de UI
 
