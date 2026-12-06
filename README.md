@@ -254,4 +254,4 @@ A suíte verifica os sinais, os exemplos, o cálculo de contraste e o comportame
 
 Código sob a [licença MIT](LICENSE). As bibliotecas listadas têm suas próprias licenças.
 
-ARCKHÉ AI — https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia
+ARCKHÉ AI — https://linnoff88-dev.github.io/arckhe-sem-cara-de-ia/
